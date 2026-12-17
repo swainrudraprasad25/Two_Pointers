@@ -15,5 +15,4 @@ class Solution:
         return nums
 
         
-a=Solution()
-print(a.removeDuplicates([0,0,1,1,1,1,2,3,3]))
+        
